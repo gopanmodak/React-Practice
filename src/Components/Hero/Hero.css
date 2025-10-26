@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: gray;
+}
+
+.hero {
+    height: 10vh;
+    background: gray;
+    text-align: center;
+    color: white;
+    line-height: 10vh;
+}
+
+.section {
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    margin-top: 5px;
+
+}
+
+.hero_content {
+    background-color: #2C2C2C;
+    color: white;
+    height: 80vh;
+    width: 70vh;
+    margin-left: 2vh;
+    margin-bottom: 2vh;
+
+}
+
+.hero_content2 {
+    background-color: #2C2C2C;
+    color: white;
+    height: 80vh;
+    width: 70vh;
+    margin-left: 1vh;
+    margin-bottom: 2vh;
+
+}
+
+.hero_content4 {
+    background-color: #2C2C2C;
+    color: white;
+    height: 80vh;
+    width: 70vh;
+    margin-bottom: 1vh;
+    margin-left: 2vh;
+
+}
+
+.hero_content5 {
+    background-color: #2C2C2C;
+    color: white;
+    height: 80vh;
+    width: 70vh;
+    margin-left: 1vh;
+    margin-bottom: 1vh;
+
+
+}
+
+.hero_content6 {
+    background-color: #2C2C2C;
+    color: white;
+    height: 80vh;
+    width: 70vh;
+    margin-left: 1vh;
+    margin-bottom: 1vh;
+
+
+}
+
+.hero_content3 {
+    background-color: #2C2C2C;
+    color: white;
+    height: 80vh;
+    width: 70vh;
+    margin-left: 1vh;
+    margin-bottom: 2vh;
+
+
+}
+
+
+img {
+    height: 320px;
+    width: 40vh;
+    margin-left: 13vh;
+    margin-top: 2vh;
+    margin-bottom: 2vh;
+     transition: all 0.4s ease-in-out; 
+}
+
+p {
+    color: #FFA500;
+    margin-left: 10px;
+
+    padding: 5px;
+}
+
+.d {
+    color: #FFFFFF;
+    font-size: 0.8rem;
+    padding: 5px;
+    font-family: fantasy;
+    margin-left: 10px;
+
+}
+
+h4 {
+    color: #FFFFFF;
+    font-size: 1rem;
+    padding: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 10px;
+
+}
+
+
+button {
+    background-color: white;
+    color: #FFA500;
+    height: 25px;
+    padding: 5px;
+    font-size: 0.8rem;
+    border-radius: 10px;
+    margin-left: 10px;
+    transition: all 0.4s ease-in-out;
+    border: none;
+}
+
+button:hover {
+    background-color: #FFA500;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+img:hover{
+    transform: scale(1.1);
+    transition: all 0.4s ease-in-out;
+        cursor: pointer;
+    
+      
+}

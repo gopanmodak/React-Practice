@@ -1,0 +1,16 @@
+.main{
+    background: #725656;
+    height: 90vh;
+}
+
+.subMain{
+    color: #161816;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.para{
+    color: #FFFFFF;
+    text-align: center;
+}
